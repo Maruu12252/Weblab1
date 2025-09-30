@@ -1,6 +1,8 @@
 <?php
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $name = htmlspecialchars($_POST["name"]);
-    echo "Привіт, $name!";
+    $email = htmlspecialchars($_POST["email"]);
+
+    echo "Привіт, $name! Ваш email: $email";
 }
 ?>
